@@ -1,0 +1,7 @@
+.git
+.github
+Dockerfile
+.dockerignore
+compose.y*ml
+README.md
+LICENSE
